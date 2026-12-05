@@ -1,0 +1,2 @@
+Meu primeiro arquivo versionado com Git.
+Residência Serratec - Análise de Dados.
